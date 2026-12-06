@@ -1,5 +1,5 @@
 {
-  "version": "1.0.3+35",
-  "url": "https://github.com/yourumk/infinity-mobile-2026/releases/download/v1.0.3/app-release.apk",
-  "changelog": "- Correctif critique d'installation Android 8 à 16 (signature universelle unifiée V2/V3 YOUNES MOUFFOK & alignement mémoire 16 Ko)\n- Suppression des blocages Google Play Protect / Samsung Auto Blocker / Xiaomi HyperOS\n- Nouvel installeur OTA natif ultra-rapide avec vérification d'intégrité APK\n- Synchronisation temps réel Distribution, Dépôts, Stock & Tournées"
+  "version": "1.0.4+36",
+  "url": "https://github.com/yourumk/infinity-mobile-2026/releases/download/v1.0.4/app-release.apk",
+  "changelog": "- Impression Arabe 100% compatible sur toutes les imprimantes thermiques Bluetooth & PDF (police Cairo embarquée hors-ligne + découpage anti-saturation tampon)\n- Synchronisation temps réel ultra-rapide PC -> Mobile (~3s) : nouveaux articles, factures, dettes clients, versements et fournisseurs\n- Affichage complet du catalogue multi-dépôts par défaut (correction des articles manquants)\n- Création des transferts inter-dépôts réservée au logiciel PC (réception des transferts et chargements fourgon maintenue)"
 }
