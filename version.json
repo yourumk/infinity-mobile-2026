@@ -1,5 +1,5 @@
 {
-  "version": "1.0.4+36",
-  "url": "https://github.com/yourumk/infinity-mobile-2026/releases/download/v1.0.4/app-release.apk",
-  "changelog": "- Impression Arabe 100% compatible sur toutes les imprimantes thermiques Bluetooth & PDF (police Cairo embarquée hors-ligne + découpage anti-saturation tampon)\n- Synchronisation temps réel ultra-rapide PC -> Mobile (~3s) : nouveaux articles, factures, dettes clients, versements et fournisseurs\n- Affichage complet du catalogue multi-dépôts par défaut (correction des articles manquants)\n- Création des transferts inter-dépôts réservée au logiciel PC (réception des transferts et chargements fourgon maintenue)"
+  "version": "1.0.5+37",
+  "url": "https://github.com/yourumk/infinity-mobile-2026/releases/download/v1.0.5/app-release.apk",
+  "changelog": "- Impression des tickets avec articles écrits en Arabe corrigée (Bluetooth & PDF)\n- Synchronisation rapide avec le logiciel PC (articles, stocks multi-dépôts, factures et clients)\n- Recherche rapide améliorée et corrections de fluidité générale"
 }
